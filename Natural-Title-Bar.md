@@ -1,3 +1,5 @@
+**Please use `scroll-bar-background` instead. This patch no longer included in Emacs mac port formula.**
+
 Natural title bar, the name adopted from same feature patch for [emacs-plus](https://github.com/d12frosted/homebrew-emacs-plus), means title bar color inferred by theme. Similar features seen on Atom, VSCode and latest Sublime text.
 
 # Usage
