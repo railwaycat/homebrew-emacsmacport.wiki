@@ -1,5 +1,5 @@
 Natural title bar, the name adopted from same feature patch for [emacs-plus](https://github.com/d12frosted/homebrew-emacs-plus), means title bar color inferred by theme. Similar features seen on Atom, VSCode and latest Sublime text.
-
+123123123
 # Usage
 
 This feature **DISABLED** by default.
