@@ -18,8 +18,8 @@
 # Icon Options
 |Option|Comments
 |-|-|
-|`--with-emacs-big-sur-icon`|Using Emacs icon: emacs-big-sur-icon
-|`--with-emacs-icons-project-EmacsIcon1`|Using Emacs icon: emacs-icons-project-EmacsIcon1
+|`--with-emacs-big-sur-icon`|![Using Emacs icon: emacs-big-sur-icon](https://raw.githubusercontent.com/railwaycat/homebrew-emacsmacport/master/icons/emacs-big-sur-icon.png)
+|`--with-emacs-icons-project-EmacsIcon1`|![Using Emacs icon: emacs-icons-project-EmacsIcon1](https://raw.githubusercontent.com/railwaycat/homebrew-emacsmacport/master/icons/emacs-icons-project-EmacsIcon1.png)
 |`--with-emacs-icons-project-EmacsIcon2`|Using Emacs icon: emacs-icons-project-EmacsIcon2
 |`--with-emacs-icons-project-EmacsIcon3`|Using Emacs icon: emacs-icons-project-EmacsIcon3
 |`--with-emacs-icons-project-EmacsIcon4`|Using Emacs icon: emacs-icons-project-EmacsIcon4
