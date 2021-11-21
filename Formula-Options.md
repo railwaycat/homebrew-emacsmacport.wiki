@@ -37,4 +37,5 @@
 |`--with-modern-icon`|![Using Emacs icon: modern-icon](https://raw.githubusercontent.com/railwaycat/homebrew-emacsmacport/master/icons/modern-icon.png)
 |`--with-sjrmanning-icon`|![Using Emacs icon: sjrmanning-icon](https://raw.githubusercontent.com/railwaycat/homebrew-emacsmacport/master/icons/sjrmanning-icon.png)
 |`--with-spacemacs-icon`|![Using Emacs icon: spacemacs-icon](https://raw.githubusercontent.com/railwaycat/homebrew-emacsmacport/master/icons/spacemacs-icon.png)
+|`--with-retro-sink-bw`|![Using Emacs icon: retro-sink-bw](https://raw.githubusercontent.com/railwaycat/homebrew-emacsmacport/master/icons/retro-sink-bw.png)
 
