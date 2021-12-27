@@ -19,4 +19,15 @@ Other starter scripts can be found from this [gist](https://gist.github.com/rail
 Emacs mac port also available on MacPorts with name "emacs-mac-app" and "emacs-mac-app-devel", but they are not maintained by the maintainer of this formula.
 
 ### Native-comp
-Native-comp is not supported currently. See [#256](https://github.com/railwaycat/homebrew-emacsmacport/issues/256) for more discussion.
+Native-comp is not supported currently. 
+
+Discussion: [#256](https://github.com/railwaycat/homebrew-emacsmacport/issues/256)
+
+### Settings for `open -a Emacs <filename>` to use new frame
+The `open` command sends an Apple Event to Emacs, which is handled by the `mac-ae-open-documents` function in `mac-win.el` (found in `Contents/Resources/lisp/term` inside the application bundle). That function delegates to `dnd-open-local-file` whose documentation refers to `dnd-open-file-other-window`.
+
+Setting `dnd-open-file-other-window` to `t` will create a new window for an opened document.
+
+You may also need to set `pop-up-frames` to `t` or `graphic-only`. This controls Emacs' preference for using frames instead of windows across commands in general.
+
+Discussion: [#249](https://github.com/railwaycat/homebrew-emacsmacport/issues/249)
