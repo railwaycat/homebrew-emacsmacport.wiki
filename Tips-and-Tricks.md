@@ -1,5 +1,8 @@
 _Items are unordered and not in group, use search to locate a topic._
 
+### Formula Options
+Please see this page for a detailed [options list](https://github.com/railwaycat/homebrew-emacsmacport/wiki/Formula-Options): 
+
 ### Doom Emacs
 If you are using Doom Emacs, be sure to run doom sync after installation or upgrade
 ```
